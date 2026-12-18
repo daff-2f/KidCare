@@ -1,0 +1,20 @@
+/* Tema KidCare: hijau sage dan krem */
+:root { --hijau: #406852; --hijau-muda: #73977E; --krem: #F7F0E6; --teks: #26352D; --kuning: #E8A94A; --merah: #C95C5C; }
+body { background: var(--krem); color: var(--teks); }                              /* latar krem, teks hijau gelap */
+a { color: var(--hijau); }                                                         /* warna tautan */
+.brand { font-weight: 800; color: var(--hijau); text-decoration: none; font-size: 1.4rem; }   /* logo teks */
+.brand i { color: var(--hijau-muda); }                                             /* ikon logo */
+.kartu { background: #fff; border: 0; border-radius: 18px; box-shadow: 0 2px 12px rgba(38,53,45,.08); }   /* kotak putih membulat */
+.btn-kc { background: var(--hijau); border-color: var(--hijau); color: #fff; border-radius: 12px; font-weight: 600; }   /* tombol utama */
+.btn-kc:hover, .btn-kc:focus { background: #335643; border-color: #335643; color: #fff; }
+.btn-kc-outline { border: 2px solid var(--hijau); color: var(--hijau); border-radius: 12px; font-weight: 600; background: transparent; }   /* tombol garis */
+.btn-kc-outline:hover { background: var(--hijau); color: #fff; }
+.form-control:focus, .form-select:focus { border-color: var(--hijau-muda); box-shadow: 0 0 0 .2rem rgba(115,151,126,.25); }
+.sidebar { width: 250px; background: #fff; min-height: 100vh; border-right: 1px solid #e8e1d6; position: sticky; top: 0; align-self: flex-start; }   /* sidebar laptop */
+.sidebar .nav-link, .offcanvas .nav-link { color: var(--teks); border-radius: 10px; padding: .6rem .9rem; margin-bottom: .15rem; }
+.sidebar .nav-link:hover, .offcanvas .nav-link:hover { background: #eef3ef; }
+.sidebar .nav-link.active, .offcanvas .nav-link.active { background: var(--hijau); color: #fff; }   /* menu yang sedang dibuka */
+.app-main { flex: 1; min-width: 0; }                                               /* isi halaman mengisi sisa lebar */
+.topbar-mobile { background: #fff; border-bottom: 1px solid #e8e1d6; }             /* bar atas di HP */
+.angka { font-size: 1.8rem; font-weight: 800; color: var(--hijau); }               /* angka besar di kartu statistik */
+.login-wrap { min-height: 100vh; display: flex; align-items: center; padding: 1.5rem 0; }   /* menengahkan kotak login */

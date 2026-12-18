@@ -1,0 +1,216 @@
+<!DOCTYPE html>                                                      <!-- memberi tahu browser bahwa ini HTML5 -->
+<html lang="id">                                                     <!-- akar halaman, bahasa Indonesia -->
+<head>
+  <meta charset="UTF-8">                                             <!-- pengodean huruf agar tampil benar -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">   <!-- lebar halaman mengikuti layar HP -->
+  <title>KidCare - Pendamping Buku KIA Digital</title>               <!-- judul di tab browser -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">   <!-- Bootstrap (gaya siap pakai) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">   <!-- kumpulan ikon -->
+  <link href="assets/css/style.css" rel="stylesheet">                <!-- tema warna KidCare -->
+  <style>
+    html { scroll-behavior: smooth; }                                /* klik menu: halaman meluncur halus ke bagian tujuan */
+    .hero { background: linear-gradient(160deg, var(--krem) 55%, #e6efe8); padding: 4rem 0; }   /* latar hero: krem ke hijau muda */
+    .hero-visual { background: var(--hijau); color: #fff; border-radius: 28px; padding: 2.5rem 2rem; text-align: center; }   /* kotak hijau di kanan hero */
+    .hero-visual i { font-size: 5rem; }                              /* ukuran ikon besar di kotak hijau */
+    .bagian { padding: 3.5rem 0; }                                   /* jarak atas-bawah tiap bagian */
+    .bagian-putih { background: #fff; }                              /* bagian berlatar putih */
+    .ikon-bulat { width: 52px; height: 52px; border-radius: 14px; background: #e6efe8; color: var(--hijau); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }   /* kotak ikon di kartu fitur */
+    .no-langkah { width: 40px; height: 40px; border-radius: 50%; background: var(--hijau); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }   /* lingkaran nomor langkah */
+    .kaki { background: var(--hijau); color: #e9f1ec; padding: 2rem 0; }   /* footer hijau */
+  </style>
+</head>
+<body>
+
+<!-- ===== Bar navigasi atas ===== -->
+<nav class="navbar navbar-expand-md bg-white shadow-sm sticky-top">   <!-- bar putih, menempel di atas saat scroll, menu melipat di HP -->
+  <div class="container">                                            <!-- isi dibatasi lebarnya dan di tengah -->
+    <a class="brand" href="#atas"><i class="bi bi-balloon-heart-fill"></i> KidCare</a>   <!-- logo -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuAtas"><span class="navbar-toggler-icon"></span></button>   <!-- tombol tiga garis di HP -->
+    <div class="collapse navbar-collapse" id="menuAtas">             <!-- bagian menu yang bisa dilipat -->
+      <ul class="navbar-nav ms-auto align-items-md-center gap-md-2"> <!-- ms-auto: menu didorong ke kanan -->
+        <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>    <!-- menuju bagian Tentang -->
+        <li class="nav-item"><a class="nav-link" href="#fitur">Fitur</a></li>        <!-- menuju bagian Fitur -->
+        <li class="nav-item"><a class="nav-link" href="#cara-kerja">Cara Kerja</a></li>   <!-- menuju Cara Kerja -->
+        <li class="nav-item"><a class="nav-link" href="#keamanan">Keamanan</a></li>  <!-- menuju Keamanan -->
+        <li class="nav-item"><a class="btn btn-kc btn-sm" href="index.php?masuk">Masuk</a></li>   <!-- tombol ke halaman login -->
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== Hero (bagian pembuka) ===== -->
+<section class="hero" id="atas">                                     <!-- id="atas" = tujuan tautan logo -->
+  <div class="container">
+    <div class="row align-items-center g-4">                         <!-- dua kolom: teks dan kotak hijau -->
+      <div class="col-lg-7">                                         <!-- kolom teks, 7 dari 12 bagian di laptop -->
+        <h1 class="display-5 fw-bold">Catatan kesehatan ibu dan anak, <span style="color:var(--hijau)">rapi dan mudah dipantau.</span></h1>   <!-- judul besar, sebagian berwarna hijau -->
+        <p class="lead mt-3">KidCare mendampingi Buku KIA fisik: bidan mencatat pemeriksaan dan imunisasi, ibu memantau pertumbuhan anak dari rumah.</p>   <!-- kalimat penjelas -->
+        <div class="d-flex gap-2 flex-wrap mt-4">                    <!-- dua tombol berdampingan -->
+          <a href="index.php?masuk" class="btn btn-kc btn-lg">Masuk</a>    <!-- ke halaman login -->
+          <a href="#tentang" class="btn btn-kc-outline btn-lg">Pelajari</a>   <!-- turun ke bagian Tentang -->
+        </div>
+      </div>
+      <div class="col-lg-5">                                         <!-- kolom kotak hijau, 5 dari 12 bagian -->
+        <div class="hero-visual">
+          <i class="bi bi-heart-pulse"></i>                          <!-- ikon detak jantung -->
+          <div class="fw-semibold mt-2">Tumbuh sehat, tercatat baik</div>   <!-- tulisan di bawah ikon -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Tentang ===== -->
+<section class="bagian bagian-putih" id="tentang">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Apa itu KidCare?</h2>
+    <p class="mb-2">KidCare adalah sistem informasi kesehatan ibu dan anak berbasis web untuk Posyandu. Data pemeriksaan tersimpan rapi, riwayatnya tidak hilang, dan setiap ibu hanya dapat melihat data anaknya sendiri.</p>
+    <p class="text-muted mb-0">KidCare adalah pendamping Buku KIA, bukan pengganti dokumen resmi dan bukan alat diagnosis medis.</p>
+  </div>
+</section>
+
+<!-- ===== Fitur ===== -->
+<section class="bagian" id="fitur">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Fitur utama</h2>
+
+    <div class="row g-3">
+
+      <!-- Fitur 1: Data Ibu dan Anak -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-people"></i></div>
+          <h3 class="h6 fw-bold">Data Ibu dan Anak</h3>
+          <p class="small mb-0">Bidan mendaftarkan ibu dan anaknya, lalu data tersimpan secara terstruktur.</p>
+        </div>
+      </div>
+
+      <!-- Fitur 2: Pencatatan Pemeriksaan -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-clipboard2-pulse"></i></div>
+          <h3 class="h6 fw-bold">Pencatatan Pemeriksaan</h3>
+          <p class="small mb-0">Bidan mencatat berat badan, tinggi atau panjang badan, dan lingkar kepala anak setiap kunjungan.</p>
+        </div>
+      </div>
+
+      <!-- Fitur 3: Skrining Pertumbuhan Anak -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-activity"></i></div>
+          <h3 class="h6 fw-bold">Skrining Pertumbuhan Anak</h3>
+          <p class="small mb-0">Menggunakan Z-Score untuk membantu bidan memantau status gizi dan pertumbuhan anak serta mengenali kondisi yang perlu diperhatikan.</p>
+        </div>
+      </div>
+
+      <!-- Fitur 4: Grafik Pertumbuhan -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-graph-up"></i></div>
+          <h3 class="h6 fw-bold">Grafik Pertumbuhan</h3>
+          <p class="small mb-0">Ibu dapat melihat perkembangan berat badan anak melalui grafik berdasarkan riwayat pemeriksaan.</p>
+        </div>
+      </div>
+
+      <!-- Fitur 5: Riwayat Imunisasi -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-shield-plus"></i></div>
+          <h3 class="h6 fw-bold">Riwayat Imunisasi</h3>
+          <p class="small mb-0">Menyimpan catatan imunisasi anak beserta jenis dan tanggal pemberiannya.</p>
+        </div>
+      </div>
+
+      <!-- Fitur 6: Pengumuman Posyandu -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-megaphone"></i></div>
+          <h3 class="h6 fw-bold">Pengumuman Posyandu</h3>
+          <p class="small mb-0">Bidan dapat membagikan jadwal dan informasi kegiatan Posyandu kepada ibu, termasuk melalui gambar.</p>
+        </div>
+      </div>
+
+      <!-- Fitur 7: Akses Sesuai Peran -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-person-lock"></i></div>
+          <h3 class="h6 fw-bold">Akses Sesuai Peran</h3>
+          <p class="small mb-0">Bidan mengelola data, sedangkan ibu hanya dapat mengakses informasi anak yang terhubung dengan akunnya.</p>
+        </div>
+      </div>
+
+      <!-- Fitur 8: Pengelolaan Akun -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-person-gear"></i></div>
+          <h3 class="h6 fw-bold">Pengelolaan Akun</h3>
+          <p class="small mb-0">Pengguna dapat mengubah informasi akun, username, dan password sesuai hak aksesnya.</p>
+        </div>
+      </div>
+
+      <!-- Fitur 9: Informasi Hasil Skrining -->
+      <div class="col-md-6 col-lg-4">
+        <div class="kartu p-4 h-100">
+          <div class="ikon-bulat mb-3"><i class="bi bi-clipboard-data"></i></div>
+          <h3 class="h6 fw-bold">Informasi Hasil Skrining</h3>
+          <p class="small mb-0">Ibu dapat melihat hasil skrining pertumbuhan dan status gizi anak berdasarkan pemeriksaan bidan.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Cara kerja ===== -->
+<section class="bagian bagian-putih" id="cara-kerja">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Cara kerja</h2>
+    <div class="row g-4">
+      <div class="col-md-4">                                         <!-- tiga langkah berdampingan di tablet ke atas -->
+        <div class="d-flex gap-3">                                   <!-- nomor di kiri, teks di kanan -->
+          <div class="no-langkah">1</div>                            <!-- lingkaran nomor -->
+          <div><div class="fw-bold">Bidan mendaftarkan</div><div class="small">Bidan membuatkan akun ibu dan mendaftarkan anaknya.</div></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="d-flex gap-3">
+          <div class="no-langkah">2</div>
+          <div><div class="fw-bold">Bidan mencatat</div><div class="small">Hasil pemeriksaan dan imunisasi dicatat setiap kunjungan.</div></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="d-flex gap-3">
+          <div class="no-langkah">3</div>
+          <div><div class="fw-bold">Ibu memantau</div><div class="small">Ibu login dan melihat riwayat serta grafik pertumbuhan anaknya.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Keamanan ===== -->
+<section class="bagian" id="keamanan">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Keamanan data</h2>
+    <ul class="mb-4">                                                <!-- daftar poin -->
+      <li>Password disimpan dalam bentuk hash, bukan teks asli.</li>
+      <li>Halaman bidan dan ibu dipisah, dan akses dicek di server.</li>
+      <li>Ibu hanya dapat melihat data anak yang terhubung ke akunnya.</li>
+      <li>Seluruh data disini adalah data fiktif.</li>
+    </ul>
+    <a href="index.php?masuk" class="btn btn-kc">Masuk ke KidCare</a>      <!-- ke halaman login -->
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="kaki">
+  <div class="container text-center small">                          <!-- teks kecil rata tengah -->
+    <div class="fw-bold mb-1"><i class="bi bi-balloon-heart-fill"></i> KidCare</div>   <!-- nama -->
+    <div>Pendamping Buku KIA digital. Bukan pengganti dokumen resmi dan bukan alat diagnosis medis.</div>
+    <div class="mt-2">Project By Daffa D Affandi</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>   <!-- JavaScript Bootstrap: untuk menu lipat di HP -->
+</body>
+</html>

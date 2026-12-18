@@ -1,0 +1,13 @@
+# Konfigurasi database asli
+config.php
+
+# File rahasia
+.env
+
+# File sementara
+*.log
+*.tmp
+
+# File sistem Windows
+Thumbs.db
+Desktop.ini
